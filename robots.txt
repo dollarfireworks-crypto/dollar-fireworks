@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dollarfireworks.com/sitemap.xml
